@@ -1,7 +1,13 @@
 from constants import UNDER_20, TENS, ABOVE_100
 
+def number_to_word(num: int) -> str:
+    """
+    Function converts an integer into words.
 
-def number_to_word(num):
+    :param int num: The number to be converted to words.
+    :return: The word representation of the number.
+    :rtype: str
+    """
     if num < 20:
         return UNDER_20[num]
     
